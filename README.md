@@ -1,32 +1,45 @@
 # Thinkora — AI Study Companion
 
-Thinkora is an AI study companion that turns lecture notes into summaries, flashcards, and practice questions. Built with Python and Streamlit.
+Thinkora helps students turn lecture notes into a clear summary, flashcards, and practice questions for exam revision.
 
-## ✨ Features
+Built by **Zeeshan Aziz**, BS Artificial Intelligence student in Islamabad, Pakistan.
+Building in public — daily progress on GitHub and LinkedIn.
 
-- Paste lecture notes and get a concise extractive summary using TF-IDF sentence ranking
-- Key terms extracted from your notes
-- Starter structure for flashcards and practice questions
+## Problem
+Students have long lecture notes but little time before exams. Reading everything again is slow, and making flashcards and practice questions by hand takes hours.
 
-## 🛠️ Tech Stack
+## Solution
+Upload or paste your notes. Thinkora gives you:
+- 📝 A short, clear summary
+- 🃏 Flashcards for quick revision
+- ❓ Practice questions to test yourself
+- 📅 A simple revision plan (coming soon)
+- 🇵🇰 Urdu + English note support (coming soon)
 
+> AI answers can make mistakes. Always check important points with your lecture notes or teacher.
+
+## Tech Stack
 - Python
-- Streamlit
-- scikit-learn (TF-IDF)
-- pandas
+- Streamlit (first version UI)
+- scikit-learn / TF-IDF for key-topic extraction
+- FastAPI later for a full web version
 
-## 🚀 Run Locally
-
+## How to Run
 ```bash
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## 👤 Author
+## Roadmap
+- [x] Day 1: Project plan, README, Streamlit starter app
+- [x] Day 1: Paste-notes summary (extractive)
+- [x] Day 2: Flashcard generator (fill-in-the-blank cards, wired into the Streamlit app)
+- [ ] Practice question generator
+- [ ] PDF upload
+- [ ] Urdu/English support
+- [ ] 7-day exam revision plan
+- [ ] Deploy live demo
 
-Zeeshan Aziz — BS Artificial Intelligence student at Abasyn University Islamabad.
-
-- GitHub: https://github.com/Zeeshan564
+## Author
+- GitHub: https://github.com/zeeshan564
 - LinkedIn: https://www.linkedin.com/in/zeeshan-aziz-b8b053340
-
-**Code • Learn • Innovate**
